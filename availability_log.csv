@@ -1,0 +1,7 @@
+URL,StatusCode,ResponseTimeMs,Status,Timestamp,Error
+https://google.com,200,685.11,UP,2026-06-21 10:22:37,
+https://github.com,200,658.14,UP,2026-06-21 10:22:38,
+https://nonexistent-site.xyz,,5000,DOWN,2026-06-21 10:22:39,Connection error
+https://google.com,200,832.62,UP,2026-06-21 10:27:52,
+https://github.com,200,660.96,UP,2026-06-21 10:27:53,
+https://nonexistent-site.xyz,,5000,DOWN,2026-06-21 10:27:54,Connection error
