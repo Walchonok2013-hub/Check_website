@@ -4,7 +4,8 @@ import argparse
 import json
 from datetime import datetime
 import os
-
+import pandas as pd
+from datetime import datetime
 
 def read_urls_from_file(filename):
     """Читает URL из файла, каждый URL на отдельной строке."""
@@ -177,3 +178,25 @@ def main():
 
 if __name__ == '__main__':
     main()
+    
+    
+ 
+
+
+# Читаем CSV
+df = pd.read_csv('monitoring_data.csv')
+
+# Преобразуем Timestamp в datetime
+df['Timestamp'] = pd.to_datetime(df['Timestamp'])
+
+# Общая статистика
+print("Общая статистика:")
+print(df.groupby('URL')['Status'].value_counts())
+
+# Среднее время ответа по сайтам
+print("\nСреднее время ответа (мс):")
+print(df[df['Status'] == 'UP'].groupby('URL')['ResponseTimeMs'].mean())
+
+# Количество ошибок
+print("\nКоличество ошибок:")
+print(df['Error'].value_counts())   
