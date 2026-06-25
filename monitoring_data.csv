@@ -1,0 +1,16 @@
+url,status_code,response_time,status,error,timestamp
+https://google.com,200,665.067,UP,,2026-06-21T11:28:55.463439
+https://github.com,200,640.792,UP,,2026-06-21T11:28:56.273093
+https://nonexistent-site.xyz,N/A,5000.0,DOWN,"HTTPSConnectionPool(host='nonexistent-site.xyz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='nonexistent-site.xyz', port=443): Failed to resolve 'nonexistent-site.xyz' ([Errno 11001] getaddrinfo failed)""))",2026-06-21T11:28:56.321594
+https://google.com,200,639.531,UP,,2026-06-21T11:29:57.666437
+https://github.com,200,699.6569999999999,UP,,2026-06-21T11:29:58.536712
+https://nonexistent-site.xyz,N/A,5000.0,DOWN,"HTTPSConnectionPool(host='nonexistent-site.xyz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='nonexistent-site.xyz', port=443): Failed to resolve 'nonexistent-site.xyz' ([Errno 11001] getaddrinfo failed)""))",2026-06-21T11:29:58.598043
+https://google.com,200,691.9309999999999,UP,,2026-06-21T11:30:59.945566
+https://github.com,200,623.672,UP,,2026-06-21T11:31:00.740986
+https://nonexistent-site.xyz,N/A,5000.0,DOWN,"HTTPSConnectionPool(host='nonexistent-site.xyz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='nonexistent-site.xyz', port=443): Failed to resolve 'nonexistent-site.xyz' ([Errno 11001] getaddrinfo failed)""))",2026-06-21T11:31:00.760376
+https://google.com,200,601.074,UP,,2026-06-21T11:32:01.956845
+https://github.com,200,656.147,UP,,2026-06-21T11:32:02.775339
+https://nonexistent-site.xyz,N/A,5000.0,DOWN,"HTTPSConnectionPool(host='nonexistent-site.xyz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='nonexistent-site.xyz', port=443): Failed to resolve 'nonexistent-site.xyz' ([Errno 11001] getaddrinfo failed)""))",2026-06-21T11:32:02.793775
+https://google.com,200,589.157,UP,,2026-06-21T11:33:01.948718
+https://github.com,200,649.111,UP,,2026-06-21T11:33:02.758653
+https://nonexistent-site.xyz,N/A,5000.0,DOWN,"HTTPSConnectionPool(host='nonexistent-site.xyz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='nonexistent-site.xyz', port=443): Failed to resolve 'nonexistent-site.xyz' ([Errno 11001] getaddrinfo failed)""))",2026-06-21T11:33:02.777595
